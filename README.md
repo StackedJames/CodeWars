@@ -1,0 +1,2 @@
+# CodeWars
+Various JavaScript Challenges
